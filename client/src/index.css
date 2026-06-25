@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --radius: 0.25rem;
+  --color-background: #f8fafc;
+  --color-foreground: #003B5C;
+  --color-border: #e2e8f0;
+  --color-primary: #F9B800;
+  --color-primary-foreground: #003B5C;
+  --color-muted-foreground: #64748b;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #fff;
+}
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 202 100% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 202 100% 18%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 202 100% 18%;
+  --primary: 44 100% 49%;
+  --primary-foreground: 202 100% 18%;
+  --secondary: 202 100% 18%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 210 20% 96%;
+  --accent-foreground: 202 100% 18%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 202 100% 18%;
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #f8fafc;
+    color: #003B5C;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
